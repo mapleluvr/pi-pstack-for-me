@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "scope": "pure-incremental-22",
+  "upstream": {
+    "repository": "https://github.com/cursor/plugins",
+    "subpath": "pstack",
+    "version": "0.15.51",
+    "importedAt": "2026-12-05"
+  },
+  "files": [
+    {
+      "path": "skills/reframe/SKILL.md",
+      "upstreamSha256": "9720bfca62cb09c1b27b718ac823d970c39f1f65d3019bb0acb26c6ed9648329",
+      "localSha256": "9720bfca62cb09c1b27b718ac823d970c39f1f65d3019bb0acb26c6ed9648329",
+      "status": "verbatim"
+    },
+    {
+      "path": "skills/sharpen/SKILL.md",
+      "upstreamSha256": "bb404a4c765837944ee21c51aee9010c7ddbdabafeaf79b9cda45c966271ffdc",
+      "localSha256": "bb404a4c765837944ee21c51aee9010c7ddbdabafeaf79b9cda45c966271ffdc",
+      "status": "verbatim"
+    },
+    {
+      "path": "skills/in-your-own-words/SKILL.md",
+      "upstreamSha256": "5b7c7e430de4d165d019033db44cd9e4e5522e35dbb50ed5c04ac46c04711bb0",
+      "localSha256": "5b7c7e430de4d165d019033db44cd9e4e5522e35dbb50ed5c04ac46c04711bb0",
+      "status": "verbatim"
+    },
+    {
+      "path": "skills/why/SKILL.md",
+      "upstreamSha256": "e3186017c324366b0390a225fcccf9750a85bf13f4c5d7666f5de110e959f758",
+      "localSha256": "e3186017c324366b0390a225fcccf9750a85bf13f4c5d7666f5de110e959f758",
+      "status": "verbatim"
+    },
+    {
+      "path": "skills/teach/SKILL.md",
+      "upstreamSha256": "5bbbfde13d0693cdd83e564f5ed347bf4d7c573d767a91c16719fbbc4208dc04",
+      "localSha256": "5bbbfde13d0693cdd83e564f5ed347bf4d7c573d767a91c16719fbbc4208dc04",
+      "status": "verbatim"
+    },
+    {
+      "path": "skills/blast-radius/SKILL.md",
+      "upstreamSha256": "995aa236b0c84ef7a6196d1a4abceefeac4ebcbdeae557ef9d679d5eb8882204",
+      "localSha256": "995aa236b0c84ef7a6196d1a4abceefeac4ebcbdeae557ef9d679d5eb8882204",
+      "status": "verbatim"
+    },
+    {
+      "path": "skills/benchmark-checklist/SKILL.md",
+      "upstreamSha256": "ddec28406849069578fa5fcf0d341e2d4ca3eb3c58dfc08b108f7a0dd84945bb",
+      "localSha256": "ddec28406849069578fa5fcf0d341e2d4ca3eb3c58dfc08b108f7a0dd84945bb",
+      "status": "verbatim"
+    },
+    {
+      "path": "skills/create-formal-verification-skill/SKILL.md",
+      "upstreamSha256": "701ac5431a606d0ff0b4a4488e60d5899b3074a503e4287e82f023a9020ba7b5",
+      "localSha256": "701ac5431a606d0ff0b4a4488e60d5899b3074a503e4287e82f023a9020ba7b5",
+      "status": "verbatim"
+    },
+    {
+      "path": "skills/maintain-formal-verification-skill/SKILL.md",
+      "upstreamSha256": "7eaf05ada44eb69f521f6b2e167291b2431f9818fc892c72f8dd330e70681142",
+      "localSha256": "7eaf05ada44eb69f521f6b2e167291b2431f9818fc892c72f8dd330e70681142",
+      "status": "verbatim"
+    },
+    {
+      "path": "skills/statechart/SKILL.md",
+      "upstreamSha256": "347948615b473b75fa0e0e1b791ea234374cec3e5b1d2264b1f356a7cded7b70",
+      "localSha256": "347948615b473b75fa0e0e1b791ea234374cec3e5b1d2264b1f356a7cded7b70",
+      "status": "verbatim"
+    },
+    {
+      "path": "skills/ketchup/SKILL.md",
+      "upstreamSha256": "39c5bd21add4ba53609bcc75cfa39a79cd778c0c785afd7f0a4e0ab0f6282e3d",
+      "localSha256": "39c5bd21add4ba53609bcc75cfa39a79cd778c0c785afd7f0a4e0ab0f6282e3d",
+      "status": "verbatim"
+    },
+    {
+      "path": "skills/ketchup-video/SKILL.md",
+      "upstreamSha256": "8907fdddbec80c78a665babd63d91e206abed3ec0e5b1400fd8e732df63fb492",
+      "localSha256": "8907fdddbec80c78a665babd63d91e206abed3ec0e5b1400fd8e732df63fb492",
+      "status": "verbatim"
+    },
+    {
+      "path": "skills/bro/SKILL.md",
+      "upstreamSha256": "5803b79e1e6c444e3b3c2705f89a9f4ba98c502f9841fce906e61acf52af35ea",
+      "localSha256": "5803b79e1e6c444e3b3c2705f89a9f4ba98c502f9841fce906e61acf52af35ea",
+      "status": "verbatim"
+    },
+    {
+      "path": "skills/typescript-best-practices/SKILL.md",
+      "upstreamSha256": "3b895e480f067d9888ad1ebe6ec63e385dc39c463b6a6386dd7467fe92efffba",
+      "localSha256": "3b895e480f067d9888ad1ebe6ec63e385dc39c463b6a6386dd7467fe92efffba",
+      "status": "verbatim"
+    },
+    {
+      "path": "skills/how/SKILL.md",
+      "upstreamSha256": "92296e2bbe2b6091ebc8e5eae3f66f586462f39a9dd8ce42db6c634cd38505c5",
+      "localSha256": "e297921de1cb3c00ea9ddd501d36c586a5ac9dab1e877087e902264e94ebb2ff",
+      "status": "adapted-header",
+      "deviations": [
+        "Inserted ## Pi Adaptation header mapping read-only Task to pi-subagents (scout) and encouraging pi-lens navigation; upstream body kept verbatim."
+      ]
+    },
+    {
+      "path": "skills/recall/SKILL.md",
+      "upstreamSha256": "ed26dd6a955a6fd561727823c18eb0f3b03a21ae3d4a6bd9bafa267da7fa4871",
+      "localSha256": "84724f757fcce08b87a51bdfb6997f1a0bd6b8e3e60461c1313505a08d5ed9ee",
+      "status": "adapted-header",
+      "deviations": [
+        "Inserted ## Pi Adaptation header mapping transcript root to ~/.pi/agent/sessions/, fan-out to pi-subagents, and noting unbundled session-pickup/automate-me; upstream body kept verbatim."
+      ]
+    },
+    {
+      "path": "skills/create-verification-skill/SKILL.md",
+      "upstreamSha256": "106cd3c3edb1409989629da69186fcc1f06f26f9b645eb11b380489b75c5b86e",
+      "localSha256": "3ac631448d5aa3fa08f0f5152e58c76ca1fdf0ce7b0bf9e7e14d4b58b37c1748",
+      "status": "adapted-header",
+      "deviations": [
+        "Inserted ## Pi Adaptation header targeting .agents/skills/verify-<app>/ and preferring ego-browser, cu-automation, and visual-primitives; upstream body kept verbatim."
+      ]
+    },
+    {
+      "path": "skills/maintain-verification-skill/SKILL.md",
+      "upstreamSha256": "38553f39e53fdbb1bac7357dd0550e4df1546e819dc9c48387b88d1fbcd5ef5c",
+      "localSha256": "ecf1b28d602203d104422bad6a01a70004566f36d8c250f0633a9a37b1535c96",
+      "status": "adapted-header",
+      "deviations": [
+        "Inserted ## Pi Adaptation header targeting .agents/skills/verify-*/ and mapping concurrent source wave to pi-subagents (scout); upstream body kept verbatim."
+      ]
+    },
+    {
+      "path": "skills/show-me-your-work/SKILL.md",
+      "upstreamSha256": "7fe35aba93f8ae59569fd8b4ce9b331f3cffee28f9cdc60d4b59aa29ae156971",
+      "localSha256": "4aed339656e3ea4a88ceecd0f04a12f524f1fd4449867b4b5093f0305567daec",
+      "status": "adapted-header",
+      "deviations": [
+        "Inserted ## Pi Adaptation header mapping session transcript audit to ~/.pi/agent/sessions/, cross-vendor review to pi-subagents, and separating decisions.tsv from state-evo; upstream body kept verbatim."
+      ]
+    },
+    {
+      "path": "skills/correct/SKILL.md",
+      "upstreamSha256": "751860d7e5d0f1d2a6c1eced47fd3806539b692499b359ffcb9bf7e5202e0a7f",
+      "localSha256": "2a08d1f3554a147b47efc1fa9570e64ad59dcda1026ca8d20fef8ef0683bd590",
+      "status": "adapted-header",
+      "deviations": [
+        "Inserted ## Pi Adaptation header protecting state-evo docs/OVERVIEW.md, docs/state/, and docs/changes/ from docs-last pruning; upstream body kept verbatim."
+      ]
+    },
+    {
+      "path": "skills/unslop/SKILL.md",
+      "upstreamSha256": "243edd01eeadaf9da57dea4eb4f31c02e5bcf6a1a04be8409d583c5dfc11aa34",
+      "localSha256": "8d474e18c94615ef5b88bea6e29d7c5251e3ebfe0eb0a2f870ad4cc0be877332",
+      "status": "adapted-header",
+      "deviations": [
+        "Inserted ## Pi Adaptation header honoring APPEND_SYSTEM.md for Chinese deliverables while scoping English-specific rules to English docs; upstream body kept verbatim."
+      ]
+    },
+    {
+      "path": "skills/technical-writing/SKILL.md",
+      "upstreamSha256": "bda54240ebd2ac1dd43f47cdb14d412612ec52226cc804952484ff491125473d",
+      "localSha256": "8ab17573eff7628af385080d0cc367122efd8b6a9c3321a0f5a6eb375d101d42",
+      "status": "adapted-header",
+      "deviations": [
+        "Inserted ## Pi Adaptation header honoring APPEND_SYSTEM.md for Chinese-primary internal deliverables while scoping English style rules to English deliverables; upstream body kept verbatim."
+      ]
+    }
+  ],
+  "excludedSkills": {
+    "overlapping": [
+      "poteto-mode",
+      "figure-it-out",
+      "architect",
+      "tdd",
+      "interrogate",
+      "arena",
+      "swarm",
+      "no-prose",
+      "no-comments",
+      "reflect",
+      "automate-me"
+    ],
+    "cursorOnly": [
+      "setup-pstack",
+      "poteto-help",
+      "make-bot-ui"
+    ],
+    "principlesCount": 24
+  }
+}

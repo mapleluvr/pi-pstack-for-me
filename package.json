@@ -1,0 +1,16 @@
+{
+  "name": "pi-pstack-for-me",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "description": "Curated 22-skill pure-incremental subset of cursor/plugins/pstack adapted for personal Pi coding agent ecosystem",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mapleluvr/pi-pstack-for-me.git"
+  },
+  "pi": {
+    "skills": [
+      "./skills"
+    ]
+  }
+}
